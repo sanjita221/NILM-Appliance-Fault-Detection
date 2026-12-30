@@ -1,0 +1,20 @@
+{
+    "stage": "Stage 3 - Resampling",
+    "dataset": "UK-DALE House 1",
+    "period_utc": "2015-01-01 to 2015-01-07",
+    "input_sample_rate_hz": 16000,
+    "output_sample_rate_hz": 10000,
+    "resampling_ratio": "5/8",
+    "expected_files": 168,
+    "processed_or_validated_files": 168,
+    "failed_files": 0,
+    "continuity_gaps": 167,
+    "continuity_overlaps": 0,
+    "original_files_modified": false,
+    "calibration_applied": false,
+    "elapsed_seconds": 3898.75,
+    "output_folder": "D:\\UKDALE_DATA\\16kHz\\Cleaned_Data\\House_1\\2015_10kHz",
+    "per_file_report": "D:\\UKDALE_DATA\\16kHz\\Reports\\Preprocessing\\Stage3_Resampling\\resampling_per_file_report.csv",
+    "continuity_report": "D:\\UKDALE_DATA\\16kHz\\Reports\\Preprocessing\\Stage3_Resampling\\resampling_continuity_report.csv",
+    "metadata_file": "D:\\UKDALE_DATA\\16kHz\\Reports\\Preprocessing\\Stage3_Resampling\\resampling_metadata.json"
+}

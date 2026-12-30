@@ -1,0 +1,25 @@
+{
+    "stage": "Stage 3 - Resampling",
+    "dataset": "UK-DALE House 1",
+    "period_utc": "2015-01-01 to 2015-01-07",
+    "input_sample_rate_hz": 16000,
+    "output_sample_rate_hz": 10000,
+    "resampling_ratio": "5/8",
+    "input_channels": 2,
+    "channel_0": "Voltage",
+    "channel_1": "Current",
+    "output_format": "FLAC",
+    "output_subtype": "PCM_24",
+    "adc_scale": 2147483648,
+    "calibration": {
+        "volts_per_adc_step": 1.90101491444e-07,
+        "amps_per_adc_step": 4.9224284384e-08,
+        "phase_difference": -2.92555759986
+    },
+    "calibration_applied": false,
+    "original_data_modified": false,
+    "resampling_method": "scipy.signal.resample_poly",
+    "recordings_processed_independently": true,
+    "recording_gaps_filled": false,
+    "created_utc": "2026-12-26T14:31:14.329932+00:00"
+}

@@ -1,0 +1,9 @@
+Original_Data/
+Cleaned_Data/
+Temporary/
+Logs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
